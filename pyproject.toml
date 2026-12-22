@@ -1,0 +1,18 @@
+[project]
+name = "enterprise-hybrid-rag-copilot"
+version = "1.0.0"
+description = "Hybrid Vector + BM25 RAG Copilot with LangGraph orchestration, Pydantic strict citations, FastAPI, Streamlit, and rate-limit-aware evaluation on Groq."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+ignore = ["E501"]

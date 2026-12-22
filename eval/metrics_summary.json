@@ -1,0 +1,290 @@
+{
+  "total_chunks": 2690,
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "reranker_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "top_k": 5,
+  "retrieval": {
+    "bm25": {
+      "num_queries": 385,
+      "hit@5": 0.8597,
+      "recall@5": 0.8597,
+      "precision@5": 0.173,
+      "mrr": 0.7845,
+      "ndcg@5": 0.8055,
+      "latency_p50_ms": 4.6,
+      "latency_p95_ms": 6.3,
+      "by_query_type": {
+        "analytical": {
+          "count": 55,
+          "recall@5": 0.8727,
+          "mrr": 0.8455
+        },
+        "boolean": {
+          "count": 59,
+          "recall@5": 0.8644,
+          "mrr": 0.8028
+        },
+        "comparative": {
+          "count": 64,
+          "recall@5": 0.875,
+          "mrr": 0.7443
+        },
+        "descriptive": {
+          "count": 66,
+          "recall@5": 0.9091,
+          "mrr": 0.8098
+        },
+        "eligibility": {
+          "count": 1,
+          "recall@5": 1.0,
+          "mrr": 0.25
+        },
+        "eligibility inquiry": {
+          "count": 1,
+          "recall@5": 1.0,
+          "mrr": 1.0
+        },
+        "open-ended": {
+          "count": 32,
+          "recall@5": 0.7812,
+          "mrr": 0.7328
+        },
+        "procedural": {
+          "count": 98,
+          "recall@5": 0.8265,
+          "mrr": 0.7641
+        },
+        "safety": {
+          "count": 1,
+          "recall@5": 1.0,
+          "mrr": 1.0
+        },
+        "supporting": {
+          "count": 1,
+          "recall@5": 0.0,
+          "mrr": 0.0
+        },
+        "temporal": {
+          "count": 7,
+          "recall@5": 1.0,
+          "mrr": 0.9286
+        }
+      }
+    },
+    "dense": {
+      "num_queries": 385,
+      "hit@5": 0.9169,
+      "recall@5": 0.9169,
+      "precision@5": 0.1865,
+      "mrr": 0.8713,
+      "ndcg@5": 0.8907,
+      "latency_p50_ms": 13.9,
+      "latency_p95_ms": 16.3,
+      "by_query_type": {
+        "analytical": {
+          "count": 55,
+          "recall@5": 0.9636,
+          "mrr": 0.9264
+        },
+        "boolean": {
+          "count": 59,
+          "recall@5": 0.8814,
+          "mrr": 0.824
+        },
+        "comparative": {
+          "count": 64,
+          "recall@5": 0.9219,
+          "mrr": 0.8932
+        },
+        "descriptive": {
+          "count": 66,
+          "recall@5": 0.9394,
+          "mrr": 0.9141
+        },
+        "eligibility": {
+          "count": 1,
+          "recall@5": 1.0,
+          "mrr": 1.0
+        },
+        "eligibility inquiry": {
+          "count": 1,
+          "recall@5": 1.0,
+          "mrr": 1.0
+        },
+        "open-ended": {
+          "count": 32,
+          "recall@5": 0.9375,
+          "mrr": 0.8187
+        },
+        "procedural": {
+          "count": 98,
+          "recall@5": 0.8776,
+          "mrr": 0.8359
+        },
+        "safety": {
+          "count": 1,
+          "recall@5": 1.0,
+          "mrr": 1.0
+        },
+        "supporting": {
+          "count": 1,
+          "recall@5": 1.0,
+          "mrr": 1.0
+        },
+        "temporal": {
+          "count": 7,
+          "recall@5": 1.0,
+          "mrr": 0.8929
+        }
+      }
+    },
+    "hybrid": {
+      "num_queries": 385,
+      "hit@5": 0.9195,
+      "recall@5": 0.9195,
+      "precision@5": 0.187,
+      "mrr": 0.8807,
+      "ndcg@5": 0.8972,
+      "latency_p50_ms": 22.5,
+      "latency_p95_ms": 27.3,
+      "by_query_type": {
+        "analytical": {
+          "count": 55,
+          "recall@5": 0.9636,
+          "mrr": 0.9127
+        },
+        "boolean": {
+          "count": 59,
+          "recall@5": 0.8814,
+          "mrr": 0.8573
+        },
+        "comparative": {
+          "count": 64,
+          "recall@5": 0.9219,
+          "mrr": 0.888
+        },
+        "descriptive": {
+          "count": 66,
+          "recall@5": 0.9394,
+          "mrr": 0.9205
+        },
+        "eligibility": {
+          "count": 1,
+          "recall@5": 1.0,
+          "mrr": 1.0
+        },
+        "eligibility inquiry": {
+          "count": 1,
+          "recall@5": 1.0,
+          "mrr": 1.0
+        },
+        "open-ended": {
+          "count": 32,
+          "recall@5": 0.9062,
+          "mrr": 0.8542
+        },
+        "procedural": {
+          "count": 98,
+          "recall@5": 0.898,
+          "mrr": 0.8481
+        },
+        "safety": {
+          "count": 1,
+          "recall@5": 1.0,
+          "mrr": 1.0
+        },
+        "supporting": {
+          "count": 1,
+          "recall@5": 1.0,
+          "mrr": 0.25
+        },
+        "temporal": {
+          "count": 7,
+          "recall@5": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    "hybrid_rerank": {
+      "num_queries": 385,
+      "hit@5": 0.9117,
+      "recall@5": 0.9117,
+      "precision@5": 0.1881,
+      "mrr": 0.8533,
+      "ndcg@5": 0.8818,
+      "latency_p50_ms": 333.3,
+      "latency_p95_ms": 652.9,
+      "by_query_type": {
+        "analytical": {
+          "count": 55,
+          "recall@5": 0.9091,
+          "mrr": 0.8855
+        },
+        "boolean": {
+          "count": 59,
+          "recall@5": 0.8983,
+          "mrr": 0.848
+        },
+        "comparative": {
+          "count": 64,
+          "recall@5": 0.9375,
+          "mrr": 0.8716
+        },
+        "descriptive": {
+          "count": 66,
+          "recall@5": 0.9697,
+          "mrr": 0.9172
+        },
+        "eligibility": {
+          "count": 1,
+          "recall@5": 1.0,
+          "mrr": 1.0
+        },
+        "eligibility inquiry": {
+          "count": 1,
+          "recall@5": 1.0,
+          "mrr": 1.0
+        },
+        "open-ended": {
+          "count": 32,
+          "recall@5": 0.9062,
+          "mrr": 0.8438
+        },
+        "procedural": {
+          "count": 98,
+          "recall@5": 0.8571,
+          "mrr": 0.777
+        },
+        "safety": {
+          "count": 1,
+          "recall@5": 1.0,
+          "mrr": 1.0
+        },
+        "supporting": {
+          "count": 1,
+          "recall@5": 1.0,
+          "mrr": 1.0
+        },
+        "temporal": {
+          "count": 7,
+          "recall@5": 1.0,
+          "mrr": 0.9048
+        }
+      }
+    }
+  },
+  "e2e": {
+    "in_scope_total": 30,
+    "in_scope_answered": 27,
+    "false_refusal_rate": 0.1,
+    "out_of_scope_total": 15,
+    "out_of_scope_refused": 15,
+    "out_of_scope_refusal_accuracy": 1.0,
+    "avg_citation_valid_rate": 0.9815,
+    "avg_quote_faithfulness": 1.0,
+    "llm_calls_total": 30,
+    "llm_tokens_total": 47456,
+    "in_scope_latency_p50_ms": 1524.0,
+    "in_scope_latency_p95_ms": 5034.0
+  }
+}
